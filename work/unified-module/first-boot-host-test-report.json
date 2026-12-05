@@ -1,0 +1,12 @@
+{
+  "archive": "PixelShell-1.16.zip",
+  "cases": [
+    "fresh boot selects bundled Home once",
+    "existing install keeps Home preference",
+    "missing registration does not select Home",
+    "Home selection failure retains retry marker",
+    "boot timeout does not change Home"
+  ],
+  "android_execution_tested": false,
+  "real_home_or_modules_modified": false
+}

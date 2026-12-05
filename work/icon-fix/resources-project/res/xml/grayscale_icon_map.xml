@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<icons>
+    <icon drawable="@drawable/local_themed_google_camera" package="com.oplus.camera" />
+    <icon drawable="@drawable/local_themed_google_camera" package="org.lineageos.aperture" />
+    <icon drawable="@drawable/local_themed_google_camera" package="com.google.android.apps.googlecamera.fishfood" />
+    <icon drawable="@drawable/local_themed_notebooklm" package="com.google.android.apps.labs.language.tailwind" />
+    <icon drawable="@drawable/themed_icon_recorder" package="com.google.android.apps.recorder" />
+    <icon drawable="@drawable/themed_icon_settings" package="com.android.settings" />
+    <icon drawable="@drawable/themed_icon_g_translate" package="com.google.android.apps.translate" />
+    <icon drawable="@drawable/themed_icon_gpay" package="com.google.android.apps.nbu.paisa.user" />
+    <icon drawable="@drawable/themed_icon_play_services" package="com.google.android.ims" />
+    <icon drawable="@drawable/themed_icon_gfit_health" package="com.google.android.apps.fitness" />
+    <icon drawable="@drawable/themed_icon_podcasts" package="com.google.android.apps.podcasts" />
+    <icon drawable="@drawable/themed_icon_pixeltips" package="com.google.android.apps.tips" />
+    <icon drawable="@drawable/themed_icon_wear_os" package="com.google.android.wearable.app" />
+    <icon drawable="@drawable/themed_icon_classroom" package="com.google.android.apps.classroom" />
+    <icon drawable="@drawable/themed_icon_nest" package="com.nest.android" />
+</icons>

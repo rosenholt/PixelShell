@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="apps_list_pref_all_apps_tiles">true</bool>
+    <bool name="apps_list_pref_two_lines_toggle">false</bool>
+    <bool name="config_enableTaskSnapshotPreloading">true</bool>
+    <bool name="config_largeHeap">false</bool>
+    <bool name="config_materialPreferenceIconSpaceReserved">false</bool>
+    <bool name="config_widgetPickerSupportsBlurTokens">true</bool>
+    <bool name="desktop_form_factor">false</bool>
+    <bool name="enableExtensionAppFunctionService">false</bool>
+    <bool name="enablePlatformAppFunctionService">true</bool>
+    <bool name="floating_rotation_button_position_left">true</bool>
+    <bool name="home_settings_allow_divider">false</bool>
+    <bool name="home_settings_icon_space_reserved">false</bool>
+    <bool name="pref_add_icon_to_home_default">true</bool>
+    <bool name="reduce_workspace_blur_usage">false</bool>
+    <bool name="search_pref_filter_by_allow_list">false</bool>
+    <bool name="search_pref_result_people_enabled">true</bool>
+    <bool name="search_pref_result_play_enabled">true</bool>
+    <bool name="search_pref_result_settings_enabled">true</bool>
+    <bool name="search_pref_result_shortcuts_enabled">true</bool>
+    <bool name="search_pref_result_tips_enabled">true</bool>
+    <bool name="search_pref_result_web_suggest_enabled">true</bool>
+    <bool name="search_pref_show_hidden_targets">false</bool>
+    <bool name="search_pref_show_ime">false</bool>
+</resources>

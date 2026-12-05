@@ -1,0 +1,51 @@
+{
+  "playing_labels": {
+    "title_text": "endless",
+    "subtitle_text": "Crisys"
+  },
+  "weather_labels": {
+    "date": "\u0412\u0441, 22 \u043d\u043e\u044f\u0431.",
+    "subtitle_text": "1\u00b0C"
+  },
+  "paused_labels": {
+    "date": "\u0412\u0441, 22 \u043d\u043e\u044f\u0431.",
+    "subtitle_text": "1\u00b0C"
+  },
+  "resumed_labels": {
+    "title_text": "endless",
+    "subtitle_text": "Crisys"
+  },
+  "restart_labels": {
+    "title_text": "endless",
+    "subtitle_text": "Crisys"
+  },
+  "swipe_weather_and_music": true,
+  "pause_hides_and_resume_shows": true,
+  "tap_opens_spotify": true,
+  "process_restart": true,
+  "layout": [
+    {
+      "database": "launcher_4_by_6.db",
+      "rows": 0,
+      "exact_match": true
+    },
+    {
+      "database": "launcher_5_by_6.db",
+      "rows": 51,
+      "exact_match": true
+    },
+    {
+      "database": "launcher_8_by_3.db",
+      "rows": 14,
+      "exact_match": true
+    }
+  ],
+  "appearance_prefs_unchanged": [
+    "shared_prefs/local_app_appearance.xml",
+    "shared_prefs/local_icon_gallery.xml",
+    "shared_prefs/desktop_backup.xml"
+  ],
+  "external_smartspacer_absent": true,
+  "installed_sha256": "3385ceed0b8e0617710ada6395b27ff88bb35ea18e7a483de6bcf012fea59e6f",
+  "module_installed_or_reboot_tested": false
+}

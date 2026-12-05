@@ -1,0 +1,27 @@
+.class public final Landroidx/compose/ui/window/s;
+.super Landroid/view/ViewOutlineProvider;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+
+# virtual methods
+.method public final getOutline(Landroid/view/View;Landroid/graphics/Outline;)V
+    .locals 1
+
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    move-result p0
+
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result p1
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p2, v0, v0, p0, p1}, Landroid/graphics/Outline;->setRect(IIII)V
+
+    const/4 p0, 0x0
+
+    invoke-virtual {p2, p0}, Landroid/graphics/Outline;->setAlpha(F)V
+
+    return-void
+.end method

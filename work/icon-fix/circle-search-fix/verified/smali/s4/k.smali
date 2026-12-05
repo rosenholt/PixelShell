@@ -1,0 +1,31 @@
+.class public final Ls4/k;
+.super Ls4/m;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+
+# static fields
+.field public static final a:Ls4/k;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Ls4/k;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Ls4/k;->a:Ls4/k;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "Idle()"
+
+    return-object p0
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lawnicons generic_camera.svg, Apache-2.0. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp" android:height="192dp"
+    android:viewportWidth="192" android:viewportHeight="192">
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000"
+        android:strokeWidth="12" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M124,101 A28,28 0,1 1,68 101 A28,28 0,1 1,124 101 M38,157 A16,16 0,0 1,22 141 M22,65 A16,16 0,0 1,38 49 M170,141 A16,16 0,0 1,154 157 M154,49 A16,16 0,0 1,170 65 M22,65 V141 M170,65 V141 M38,157 H154 M38,49 H57 A6,6 0,0 0,61.8 46.6 L70.2,35.4 A6,6 0,0 1,75 33 H117 A6,6 0,0 1,121.8 35.4 L130.2,46.6 A6,6 0,0 0,135 49 H154" />
+</vector>

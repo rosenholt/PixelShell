@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<favorites
+  xmlns:launcher="http://schemas.android.com/apk/res-auto/com.android.launcher3">
+    <favorite launcher:className="com.google.android.apps.bard.shellapp.BardEntryPointActivity" launcher:container="-101" launcher:packageName="com.google.android.apps.bard" launcher:screen="0" launcher:x="0" launcher:y="0" />
+    <favorite launcher:className="org.chromium.chrome.browser.ChromeTabbedActivity" launcher:container="-101" launcher:packageName="com.android.chrome" launcher:screen="1" launcher:x="1" launcher:y="0" />
+    <favorite launcher:className="com.google.android.apps.gmail.twa.TwaActivity" launcher:container="-101" launcher:packageName="com.google.android.gm" launcher:screen="2" launcher:x="2" launcher:y="0" />
+    <favorite launcher:className="com.google.android.apps.calendar.twa.TwaActivity" launcher:container="-101" launcher:packageName="com.google.android.calendar" launcher:screen="3" launcher:x="3" launcher:y="0" />
+    <favorite launcher:className="com.android.documentsui.LauncherActivity" launcher:container="-101" launcher:packageName="com.google.android.documentsui" launcher:screen="4" launcher:x="4" launcher:y="0" />
+    <favorite launcher:className="com.google.android.youtube.app.honeycomb.Shell$HomeActivity" launcher:container="-101" launcher:packageName="com.google.android.youtube" launcher:screen="5" launcher:x="5" launcher:y="0" />
+    <favorite launcher:className="com.google.android.apps.photos.home.HomeActivity" launcher:container="-101" launcher:packageName="com.google.android.apps.photos" launcher:screen="6" launcher:x="6" launcher:y="0" />
+    <favorite launcher:className="com.android.vending.AssetBrowserActivity" launcher:container="-101" launcher:packageName="com.android.vending" launcher:screen="7" launcher:x="7" launcher:y="0" />
+    <appwidget launcher:className="com.google.android.googlequicksearchbox.SearchWidgetProvider" launcher:packageName="com.google.android.googlequicksearchbox" launcher:screen="0" launcher:spanX="4" launcher:spanY="1" launcher:x="0" launcher:y="1" />
+    <favorite launcher:className="com.android.vending.AssetBrowserActivity" launcher:packageName="com.android.vending" launcher:screen="0" launcher:x="0" launcher:y="4" />
+    <folder launcher:screen="0" launcher:title="@string/google_folder_name" launcher:x="1" launcher:y="4">
+        <favorite launcher:className="com.google.android.apps.youtube.music.activities.MusicActivity" launcher:packageName="com.google.android.apps.youtube.music" />
+        <favorite launcher:className="com.google.android.googlequicksearchbox.SearchActivity" launcher:packageName="com.google.android.googlequicksearchbox" />
+        <favorite launcher:className="com.google.android.maps.MapsActivity" launcher:packageName="com.google.android.apps.maps" />
+    </folder>
+</favorites>

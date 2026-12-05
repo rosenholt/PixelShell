@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/one_grid_arrow" android:layout_width="@dimen/arrow_toast_arrow_width" android:layout_height="@dimen/arrow_toast_arrow_height" />
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/bg_one_grid_migration_edu" android:layout_width="@dimen/one_grid_edu_max_width" android:layout_height="wrap_content" android:maxWidth="@dimen/one_grid_edu_max_width">
+        <ImageView android:layout_width="@dimen/one_grid_edu_icon_size" android:layout_height="@dimen/one_grid_edu_icon_size" android:layout_marginTop="@dimen/one_grid_edu_icon_margin" android:src="@drawable/one_grid_education" android:importantForAccessibility="no" android:layout_marginStart="@dimen/one_grid_edu_icon_margin" android:layout_marginEnd="@dimen/one_grid_edu_icon_margin" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/one_grid_edu_text_margin" android:layout_marginBottom="@dimen/one_grid_edu_text_margin" android:layout_weight="2.0">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/one_grid_migration_dialog_title" style="@style/TextAppearance.OneGridMigrationDialog.Title" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/one_grid_edu_subtitle_margin" android:text="@string/one_grid_migration_dialog_subtitle" style="@style/TextAppearance.OneGridMigrationDialog.Subtitle" />
+        </LinearLayout>
+        <ImageButton android:id="@id/one_grid_migration_dialog_close" android:background="?android:selectableItemBackground" android:layout_width="@dimen/one_grid_edu_close_button_size" android:layout_height="@dimen/one_grid_edu_close_button_size" android:layout_marginTop="@dimen/one_grid_edu_close_button_margin" android:src="@drawable/ic_close_no_background" android:tint="@color/materialColorTertiary" android:contentDescription="@string/one_grid_migration_dialog_close_button_content_description" android:layout_marginStart="@dimen/one_grid_edu_close_button_margin" android:layout_marginEnd="@dimen/one_grid_edu_close_button_margin" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.apps.nexuslauncher.allapps.TallCardWithImageNoIconRow android:gravity="center" android:orientation="vertical" android:padding="@dimen/search_result_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/tall_card_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="top" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.apps.nexuslauncher.allapps.SearchResultIcon android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:layout_gravity="start|top" android:orientation="vertical" android:id="@id/text_rows" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/tall_card_header_text_size" android:textColor="@color/materialColorOnSurface" android:ellipsize="end" android:gravity="start|center" android:id="@id/header" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/tall_card_text_section_margin" android:maxLines="2" android:singleLine="false" android:textAlignment="viewStart" style="@style/AllAppsSearchResultDefault" />
+            <TextView android:textSize="@dimen/search_result_hero_title_size" android:textColor="@color/materialColorOnSurfaceVariant" android:ellipsize="end" android:gravity="start|center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:textAlignment="viewStart" style="@style/AllAppsSearchResult" />
+            <TextView android:textSize="@dimen/search_result_hero_subtitle_size" android:textColor="@color/materialColorOnSurfaceVariant" android:ellipsize="end" android:id="@id/subtitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:singleLine="false" style="@style/AllAppsSearchResult" />
+            <TextView android:textSize="@dimen/search_result_hero_subtitle_size" android:ellipsize="end" android:id="@id/attribution" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/tall_card_text_section_margin" android:maxLines="1" android:singleLine="true" style="@style/AllAppsSearchResult.Attribution" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="end" android:id="@id/image" android:background="@drawable/tall_card_image_background" android:clickable="false" android:layout_width="@dimen/tall_card_image_size" android:layout_height="@dimen/tall_card_image_size" android:layout_marginStart="@dimen/search_result_image_start_margin" android:clipToOutline="true" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/child_placeholder" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <HorizontalScrollView android:layout_gravity="end|center" android:id="@id/action_list_container" android:visibility="gone" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/tall_card_text_section_margin">
+        <LinearLayout android:orientation="horizontal" android:id="@id/action_list" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </HorizontalScrollView>
+</com.google.android.apps.nexuslauncher.allapps.TallCardWithImageNoIconRow>

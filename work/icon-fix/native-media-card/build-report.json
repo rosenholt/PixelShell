@@ -1,0 +1,21 @@
+{
+  "sha256": "3385ceed0b8e0617710ada6395b27ff88bb35ea18e7a483de6bcf012fea59e6f",
+  "unchanged_entries": 1328,
+  "modified_dex": "classes2.dex",
+  "added_dex": "classes5.dex",
+  "classes2_classes": 2742,
+  "changed_classes": [
+    "com\\google\\android\\apps\\nexuslauncher\\NexusLauncherActivity.smali",
+    "com\\google\\android\\systemui\\smartspace\\BcSmartspaceView.smali"
+  ],
+  "same_signer": true,
+  "added_classes": [
+    "com/android/launcher3/localmedia/LocalMediaCard$$ExternalSyntheticLambda0.smali",
+    "com/android/launcher3/localmedia/LocalMediaCard$HeaderHook.smali",
+    "com/android/launcher3/localmedia/LocalMediaCard$Subscription.smali",
+    "com/android/launcher3/localmedia/LocalMediaCard-IA.smali",
+    "com/android/launcher3/localmedia/LocalMediaCard.smali"
+  ],
+  "external_apps_required": false,
+  "main_dex_dragfix_unchanged": true
+}

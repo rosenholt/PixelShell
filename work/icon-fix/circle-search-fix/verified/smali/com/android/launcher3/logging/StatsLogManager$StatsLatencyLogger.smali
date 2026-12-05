@@ -1,0 +1,59 @@
+.class public interface abstract Lcom/android/launcher3/logging/StatsLogManager$StatsLatencyLogger;
+.super Ljava/lang/Object;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+
+# virtual methods
+.method public log(Lcom/android/launcher3/logging/StatsLogManager$EventEnum;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public withCardinality(I)Lcom/android/launcher3/logging/StatsLogManager$StatsLatencyLogger;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public withEndTimestamp(J)Lcom/android/launcher3/logging/StatsLogManager$StatsLatencyLogger;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public withInstanceId(Lcom/android/launcher3/logging/InstanceId;)Lcom/android/launcher3/logging/StatsLogManager$StatsLatencyLogger;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public withLatency(J)Lcom/android/launcher3/logging/StatsLogManager$StatsLatencyLogger;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public withPackageId(I)Lcom/android/launcher3/logging/StatsLogManager$StatsLatencyLogger;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public withQueryLength(I)Lcom/android/launcher3/logging/StatsLogManager$StatsLatencyLogger;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public withSubEventType(I)Lcom/android/launcher3/logging/StatsLogManager$StatsLatencyLogger;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public withType(Lcom/android/launcher3/logging/StatsLogManager$StatsLatencyLogger$LatencyType;)Lcom/android/launcher3/logging/StatsLogManager$StatsLatencyLogger;
+    .locals 0
+
+    return-object p0
+.end method

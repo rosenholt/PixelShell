@@ -1,0 +1,7 @@
+{
+  "main_dex_classes": 12756,
+  "changed_classes": [
+    "com\\android\\launcher3\\dragndrop\\DragView$$ExternalSyntheticLambda2.smali"
+  ],
+  "non_main_entries_unchanged": 1328
+}

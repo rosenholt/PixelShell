@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lawnicons google_notebooklm.svg, Apache-2.0. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp" android:height="192dp"
+    android:viewportWidth="192" android:viewportHeight="192">
+    <path android:fillColor="#00000000" android:strokeColor="#FF000000"
+        android:strokeWidth="12" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M170,116 A74,74 0,0 0,124.319 47.633 A74.01,74.01 0,0 0,43.674 63.674 A74,74 0,0 0,22 116 M136,133 A57,57 0,0 0,119.305 92.695 A57,57 0,0 0,57.187 80.339 A57,57 0,0 0,22 133 M102,146 A40.005,40.005 0,0 0,77.307 109.045 A40,40 0,0 0,33.716 117.716 A40,40 0,0 0,22 146 M22,116 V146 M170,116 V146 M136,131 V146" />
+</vector>

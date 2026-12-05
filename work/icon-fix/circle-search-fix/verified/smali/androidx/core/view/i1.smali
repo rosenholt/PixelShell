@@ -1,0 +1,22 @@
+.class public abstract Landroidx/core/view/i1;
+.super Landroidx/core/view/h1;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Landroidx/core/view/h1;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroidx/core/view/a2;)V
+    .locals 0
+
+    .line 4
+    invoke-direct {p0, p1}, Landroidx/core/view/h1;-><init>(Landroidx/core/view/a2;)V
+
+    return-void
+.end method

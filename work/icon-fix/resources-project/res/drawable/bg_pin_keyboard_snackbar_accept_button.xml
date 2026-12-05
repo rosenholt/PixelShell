@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="?android:colorControlHighlight"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:androidprv="http://schemas.android.com/apk/prv/res/android">
+    <item android:top="6.0dp" android:bottom="6.0dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/rounded_button_radius" />
+            <solid android:color="@color/materialColorSurfaceContainerHigh" />
+            <stroke android:width="1.0dp" android:color="@color/materialColorPrimary" />
+            <padding android:left="16.0dp" android:top="8.0dp" android:right="16.0dp" android:bottom="8.0dp" />
+        </shape>
+    </item>
+</ripple>

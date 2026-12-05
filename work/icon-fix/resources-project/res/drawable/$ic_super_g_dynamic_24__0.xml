@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gradient android:type="sweep" android:centerX="12.0" android:centerY="12.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <item android:color="@color/super_g_dynamic_primary" android:offset="@dimen/super_g_color_gradient_offset_1" />
+    <item android:color="@color/super_g_dynamic_primary" android:offset="@dimen/super_g_color_gradient_offset_2" />
+    <item android:color="@color/super_g_dynamic_primary" android:offset="@dimen/super_g_color_gradient_offset_3" />
+    <item android:color="@color/super_g_dynamic_primary_transition" android:offset="@dimen/super_g_color_gradient_offset_4" />
+    <item android:color="@color/super_g_dynamic_secondary" android:offset="@dimen/super_g_color_gradient_offset_5" />
+    <item android:color="@color/super_g_dynamic_secondary" android:offset="@dimen/super_g_color_gradient_offset_6" />
+    <item android:color="@color/super_g_dynamic_secondary_transition" android:offset="@dimen/super_g_color_gradient_offset_7" />
+    <item android:color="@color/super_g_dynamic_tertiary" android:offset="@dimen/super_g_color_gradient_offset_8" />
+    <item android:color="@color/super_g_dynamic_tertiary" android:offset="@dimen/super_g_color_gradient_offset_9" />
+    <item android:color="@color/super_g_dynamic_tertiary" android:offset="@dimen/super_g_color_gradient_offset_10" />
+    <item android:color="@color/super_g_dynamic_tertiary" android:offset="@dimen/super_g_color_gradient_offset_11" />
+    <item android:color="@color/super_g_dynamic_quaternary_transition_one" android:offset="@dimen/super_g_color_gradient_offset_12" />
+    <item android:color="@color/super_g_dynamic_quaternary_transition_two" android:offset="@dimen/super_g_color_gradient_offset_13" />
+    <item android:color="@color/super_g_dynamic_quaternary" android:offset="@dimen/super_g_color_gradient_offset_14" />
+    <item android:color="@color/super_g_dynamic_quaternary" android:offset="@dimen/super_g_color_gradient_offset_15" />
+    <item android:color="@color/super_g_dynamic_quaternary" android:offset="@dimen/super_g_color_gradient_offset_16" />
+    <item android:color="@color/super_g_dynamic_primary" android:offset="@dimen/super_g_color_gradient_offset_17" />
+</gradient>

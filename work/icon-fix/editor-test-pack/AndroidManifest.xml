@@ -1,0 +1,1 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.local.appearance.testpack"><application android:label="Editor Test Pack" android:hasCode="false"/></manifest>

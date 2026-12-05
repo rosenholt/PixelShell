@@ -1,0 +1,11 @@
+{
+  "sha256": "8a8c420efc3eb54c1320f5545e09062f3e0b75a60aafd1d59cbde07b67820b92",
+  "base_sha256": "3385ceed0b8e0617710ada6395b27ff88bb35ea18e7a483de6bcf012fea59e6f",
+  "same_signer": true,
+  "unchanged_entries": 1329,
+  "changed_classes": [
+    "com/android/quickstep/util/ContextualSearchStateManager.smali"
+  ],
+  "main_dex_classes": 12756,
+  "all_other_dex_unchanged": true
+}

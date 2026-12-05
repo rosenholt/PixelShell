@@ -1,0 +1,23 @@
+.class public abstract Lcom/android/launcher3/widgetpicker/ui/components/SinglePaneLayoutDimensions;
+.super Ljava/lang/Object;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+
+# static fields
+.field public static final searchBarBottomMargin:F
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const/high16 v0, 0x41800000    # 16.0f
+
+    invoke-static {v0}, Landroidx/compose/ui/unit/Dp;->constructor-impl(F)F
+
+    move-result v0
+
+    sput v0, Lcom/android/launcher3/widgetpicker/ui/components/SinglePaneLayoutDimensions;->searchBarBottomMargin:F
+
+    return-void
+.end method

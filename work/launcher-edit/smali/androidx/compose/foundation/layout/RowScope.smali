@@ -1,0 +1,38 @@
+.class public interface abstract Landroidx/compose/foundation/layout/RowScope;
+.super Ljava/lang/Object;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+
+# direct methods
+.method public static synthetic weight$default(Landroidx/compose/foundation/layout/RowScope;Landroidx/compose/ui/Modifier;FZILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+    .locals 0
+
+    if-nez p5, :cond_1
+
+    and-int/lit8 p4, p4, 0x2
+
+    if-eqz p4, :cond_0
+
+    const/4 p3, 0x1
+
+    :cond_0
+    invoke-interface {p0, p1, p2, p3}, Landroidx/compose/foundation/layout/RowScope;->a(Landroidx/compose/ui/Modifier;FZ)Landroidx/compose/ui/Modifier;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1
+    const-string p0, "Super calls with default arguments not supported in this target, function: weight"
+
+    invoke-static {p0}, Lkotlinx/coroutines/o0;->b(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public abstract a(Landroidx/compose/ui/Modifier;FZ)Landroidx/compose/ui/Modifier;
+.end method

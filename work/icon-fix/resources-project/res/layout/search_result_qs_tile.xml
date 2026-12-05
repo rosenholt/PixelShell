@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.apps.nexuslauncher.allapps.SearchResultQSTile android:orientation="horizontal" android:id="@id/tile_layout" android:background="@drawable/qs_tile_background" android:layout_width="@dimen/search_result_qs_tile_width" android:layout_height="@dimen/search_result_qs_tile_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/legacy_tile_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/tile_icon" android:layout_width="@dimen/search_result_qs_tile_image_size" android:layout_height="@dimen/search_result_qs_tile_image_size" android:layout_marginStart="@dimen/search_result_qs_tile_image_margin_start" android:layout_marginEnd="@dimen/search_result_qs_tile_image_margin_end" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/injected_tile_icon" android:visibility="gone" android:layout_width="@dimen/search_row_icon_size" android:layout_height="@dimen/search_row_icon_size" android:layout_marginStart="@dimen/search_result_padding" android:layout_marginEnd="@dimen/search_result_padding" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/tile_label_group" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/materialColorOnSurface" android:ellipsize="marquee" android:id="@id/tile_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" style="@style/AllAppsSearchResult" />
+            <TextView android:textColor="@color/materialColorOnSurfaceVariant" android:ellipsize="marquee" android:id="@id/tile_secondary_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" style="@style/AllAppsSearchResultDefault" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/chevron_icon" android:visibility="gone" android:layout_width="@dimen/search_result_qs_tile_image_size" android:layout_height="@dimen/search_result_qs_tile_image_size" android:src="@drawable/ic_chevron_right" android:layout_marginStart="@dimen/search_result_qs_tile_image_margin_end" android:layout_marginEnd="@dimen/search_result_qs_tile_image_margin_end" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/compose_tile_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.google.android.apps.nexuslauncher.allapps.SearchResultQSTile>

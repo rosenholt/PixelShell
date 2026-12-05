@@ -1,0 +1,12 @@
+{
+  "cases": [
+    "repair",
+    "already-visible",
+    "source-missing",
+    "disabled",
+    "mount-fails",
+    "label-fails",
+    "wrong-process"
+  ],
+  "real_mounts": false
+}

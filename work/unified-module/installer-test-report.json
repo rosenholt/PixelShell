@@ -1,0 +1,15 @@
+{
+  "archive": "PixelLauncher17-Customizer-1.16-MusicCards-PRIVATE-KernelSU.zip",
+  "cases": [
+    "not KernelSU",
+    "missing dependency",
+    "disabled dependency",
+    "dependency pending removal",
+    "wrong installed APK",
+    "valid consolidation (sandbox)"
+  ],
+  "android_shell_syntax": "4 scripts passed",
+  "real_modules_modified": false,
+  "installed_or_reboot_tested": false,
+  "sandbox": "/data/local/tmp/pixel-unified-check-64ad4aba3f1848529875610c745968cb"
+}

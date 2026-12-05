@@ -1,0 +1,9 @@
+version: 3.0.3
+apkFileName: PixelLauncher-blur.apk
+sdkInfo:
+  minSdkVersion: 29
+doNotCompress:
+- arsc
+- dex
+- png
+- assets/fonts/LockScreenWeatherFilledRoundVF.ttf

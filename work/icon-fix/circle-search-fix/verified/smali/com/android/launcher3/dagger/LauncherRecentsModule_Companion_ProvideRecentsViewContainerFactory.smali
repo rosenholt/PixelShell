@@ -1,0 +1,28 @@
+.class public final Lcom/android/launcher3/dagger/LauncherRecentsModule_Companion_ProvideRecentsViewContainerFactory;
+.super Ljava/lang/Object;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+# interfaces
+.implements Lv9/e;
+
+
+# instance fields
+.field public contextProvider:Lv9/f;
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/launcher3/dagger/LauncherRecentsModule_Companion_ProvideRecentsViewContainerFactory;->contextProvider:Lv9/f;
+
+    iget-object p0, p0, Lv9/f;->a:Ljava/lang/Object;
+
+    check-cast p0, Lcom/android/launcher3/views/ActivityContext;
+
+    check-cast p0, Lcom/android/quickstep/views/RecentsViewContainer;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-object p0
+.end method

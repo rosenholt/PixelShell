@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.launcher3.settings.NotificationDotsPreference android:persistent="false" android:title="@string/notification_dots_title" android:key="pref_icon_badging" android:widgetLayout="@layout/notification_pref_warning" />
+    <PreferenceScreen android:persistent="false" android:title="@string/smartspace_preferences_in_settings" android:key="pref_smartspace" android:summary="@string/smartspace_preferences_in_settings_desc" />
+    <SwitchPreference android:title="@string/auto_add_shortcuts_label" android:key="pref_add_icon_to_home" android:summary="@string/auto_add_shortcuts_description" android:defaultValue="true" />
+    <SwitchPreference android:title="@string/title_show_google_app_default" android:key="pref_enable_minus_one" android:summary="@string/pref_show_google_now_summary" android:defaultValue="true" />
+    <SwitchPreference android:title="@string/overview_suggestions_settings_title" android:key="pref_overview_action_suggestions" android:summary="@string/overview_suggestions_settings_summary" android:defaultValue="true" />
+    <PreferenceScreen android:persistent="false" android:title="@string/suggestion_pref_screen_title" android:key="pref_suggestions" android:summary="@string/suggestion_pref_screen_desc" />
+    <PreferenceScreen android:persistent="false" android:title="@string/search_pref_screen_title" android:key="search_settings" android:summary="@string/search_pref_screen_desc">
+        <SwitchPreference android:persistent="true" android:title="@string/search_pref_result_websuggest_title" android:key="pref_allowWebResult" android:defaultValue="@bool/search_pref_result_web_suggest_enabled" />
+        <Preference android:persistent="false" android:title="@string/search_pref_web_settings" android:key="search_web_settings_standalone" />
+        <PreferenceScreen android:persistent="true" android:title="@string/search_pref_result_aiai_title" android:key="search_aiai_corpus" android:summary="@string/search_pref_result_aiai_desc" />
+    </PreferenceScreen>
+    <PreferenceScreen android:persistent="true" android:title="@string/app_list_pref_screen_title" android:key="app_list_settings" android:summary="@string/app_list_pref_screen_desc">
+        <SwitchPreference android:persistent="true" android:title="@string/keyboard_show" android:key="pref_search_show_keyboard" android:summary="@string/keyboard_show_desc" android:defaultValue="@bool/search_pref_show_ime" />
+        <SwitchPreference android:persistent="true" android:title="@string/app_list_pref_screen_enable_two_line_title" android:key="pref_enable_two_line_toggle" android:summary="@string/app_list_pref_screen_enable_two_line_summary" android:defaultValue="@bool/apps_list_pref_two_lines_toggle" />
+    </PreferenceScreen>
+    <SwitchPreference android:persistent="true" android:title="@string/landscape_mode_title" android:key="pref_fixed_landscape_mode" android:summary="@string/landscape_mode_desc" android:defaultValue="false" />
+</PreferenceScreen>

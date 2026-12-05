@@ -1,0 +1,54 @@
+.class public final synthetic Lcom/android/launcher3/allapps/AlphabeticalAppsList$$ExternalSyntheticLambda2;
+.super Ljava/lang/Object;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+# interfaces
+.implements Ljava/util/function/Supplier;
+
+
+# instance fields
+.field public final synthetic a:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, Lcom/android/launcher3/allapps/AlphabeticalAppsList$$ExternalSyntheticLambda2;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .locals 1
+
+    iget p0, p0, Lcom/android/launcher3/allapps/AlphabeticalAppsList$$ExternalSyntheticLambda2;->a:I
+
+    packed-switch p0, :pswitch_data_0
+
+    new-instance p0, Ljava/util/ArrayList;
+
+    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+
+    return-object p0
+
+    :pswitch_0
+    new-instance p0, Ljava/util/TreeMap;
+
+    new-instance v0, Lcom/android/launcher3/util/LabelComparator;
+
+    invoke-direct {v0}, Lcom/android/launcher3/util/LabelComparator;-><init>()V
+
+    invoke-direct {p0, v0}, Ljava/util/TreeMap;-><init>(Ljava/util/Comparator;)V
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

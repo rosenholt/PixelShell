@@ -1,0 +1,25 @@
+.class public abstract Landroidx/activity/compose/d;
+.super Ljava/lang/Object;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+
+# static fields
+.field public static final a:Landroidx/compose/runtime/f0;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Landroidx/activity/compose/c;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {v0}, Landroidx/compose/runtime/z;->d(Lta/c;)Landroidx/compose/runtime/f0;
+
+    move-result-object v0
+
+    sput-object v0, Landroidx/activity/compose/d;->a:Landroidx/compose/runtime/f0;
+
+    return-void
+.end method

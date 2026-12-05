@@ -1,0 +1,241 @@
+.class public final Lv9/l;
+.super Ljava/lang/Object;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+# interfaces
+.implements Lv9/e;
+
+
+# instance fields
+.field public a:Ljava/util/List;
+
+.field public b:Ljava/util/List;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
+
+    invoke-static {v0}, Lv9/f;->a(Ljava/lang/Object;)Lv9/f;
+
+    return-void
+.end method
+
+.method public static a(II)Lv9/k;
+    .locals 2
+
+    new-instance v0, Lv9/k;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    if-nez p0, :cond_0
+
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1, p0}, Ljava/util/ArrayList;-><init>(I)V
+
+    move-object p0, v1
+
+    :goto_0
+    iput-object p0, v0, Lv9/k;->a:Ljava/util/List;
+
+    if-nez p1, :cond_1
+
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    goto :goto_1
+
+    :cond_1
+    new-instance p0, Ljava/util/ArrayList;
+
+    invoke-direct {p0, p1}, Ljava/util/ArrayList;-><init>(I)V
+
+    :goto_1
+    iput-object p0, v0, Lv9/k;->b:Ljava/util/List;
+
+    invoke-static {}, Ljava/lang/invoke/VarHandle;->storeStoreFence()V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .locals 7
+
+    iget-object v0, p0, Lv9/l;->a:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    iget-object v2, p0, Lv9/l;->b:Ljava/util/List;
+
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    iget-object v2, p0, Lv9/l;->b:Ljava/util/List;
+
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    move v4, v3
+
+    :goto_0
+    if-ge v4, v2, :cond_0
+
+    iget-object v5, p0, Lv9/l;->b:Ljava/util/List;
+
+    invoke-interface {v5, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lv9/j;
+
+    invoke-interface {v5}, Lea/a;->get()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ljava/util/Collection;
+
+    invoke-interface {v5}, Ljava/util/Collection;->size()I
+
+    move-result v6
+
+    add-int/2addr v0, v6
+
+    invoke-interface {v1, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v2, Ljava/util/HashSet;
+
+    const/4 v4, 0x3
+
+    if-ge v0, v4, :cond_1
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_1
+
+    :cond_1
+    const/high16 v4, 0x40000000    # 2.0f
+
+    if-ge v0, v4, :cond_2
+
+    int-to-float v0, v0
+
+    const/high16 v4, 0x3f400000    # 0.75f
+
+    div-float/2addr v0, v4
+
+    const/high16 v4, 0x3f800000    # 1.0f
+
+    add-float/2addr v0, v4
+
+    float-to-int v0, v0
+
+    goto :goto_1
+
+    :cond_2
+    const v0, 0x7fffffff
+
+    :goto_1
+    invoke-direct {v2, v0}, Ljava/util/HashSet;-><init>(I)V
+
+    iget-object v0, p0, Lv9/l;->a:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    move v4, v3
+
+    :goto_2
+    if-ge v4, v0, :cond_3
+
+    iget-object v5, p0, Lv9/l;->a:Ljava/util/List;
+
+    invoke-interface {v5, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lv9/j;
+
+    invoke-interface {v5}, Lea/a;->get()Ljava/lang/Object;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-interface {v2, v5}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_2
+
+    :cond_3
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    :goto_3
+    if-ge v3, p0, :cond_5
+
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Collection;
+
+    invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_4
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_4
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-interface {v2, v4}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+
+    goto :goto_4
+
+    :cond_4
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_3
+
+    :cond_5
+    invoke-static {v2}, Ljava/util/Collections;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    move-result-object p0
+
+    return-object p0
+.end method

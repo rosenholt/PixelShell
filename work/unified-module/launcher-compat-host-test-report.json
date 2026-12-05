@@ -1,0 +1,12 @@
+{
+  "cases": [
+    "google retained",
+    "aosp fallback",
+    "other ROM picker",
+    "resolved third party",
+    "no picker",
+    "explicit search off",
+    "explicit search on"
+  ],
+  "android_execution_tested": false
+}

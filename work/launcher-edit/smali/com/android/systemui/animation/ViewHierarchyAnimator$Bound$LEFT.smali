@@ -1,0 +1,23 @@
+.class final Lcom/android/systemui/animation/ViewHierarchyAnimator$Bound$LEFT;
+.super Lcom/android/systemui/animation/ViewHierarchyAnimator$Bound;
+.source "go/retraceme 8bcbbc35bb13161dedaa519f339f298517b051dcbf8e2046701ae935fa579434"
+
+
+# virtual methods
+.method public final getValue(Landroid/view/View;)I
+    .locals 0
+
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final setValue(Landroid/view/View;I)V
+    .locals 0
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->setLeft(I)V
+
+    return-void
+.end method

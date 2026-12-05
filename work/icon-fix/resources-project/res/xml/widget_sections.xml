@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget-sections
+  xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <section launcher:category="0" launcher:sectionDrawable="@drawable/ic_conversations_widget_category" launcher:sectionTitle="@string/widget_category_conversations">
+        <widget launcher:provider="com.android.systemui/.people.widget.PeopleSpaceWidgetProvider" />
+    </section>
+    <section launcher:category="1" launcher:sectionDrawable="@drawable/ic_note_taking_widget_category" launcher:sectionTitle="@string/widget_category_note_taking">
+        <widget launcher:provider="com.android.systemui/com.android.systemui.notetask.shortcut.CreateNoteTaskShortcutActivity" />
+    </section>
+    <section launcher:category="3" launcher:sectionDrawable="@drawable/ic_battery_widget_category" launcher:sectionTitle="@string/widget_category_battery">
+        <widget launcher:provider="com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.batterywidget.impl.BatteryAppWidgetProvider" />
+    </section>
+    <section launcher:category="4" launcher:sectionDrawable="@drawable/ic_snapshot_widget_category" launcher:sectionTitle="@string/widget_category_snapshot">
+        <widget launcher:provider="com.google.android.apps.pixel.familyspace/com.google.android.apps.pixel.familyspace.widget.FamilySpaceWidgetProvider" />
+    </section>
+</widget-sections>

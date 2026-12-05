@@ -1,0 +1,32 @@
+{
+  "archive": "PixelShell-1.16.zip",
+  "cases": [
+    "not KernelSU",
+    "wrong Android",
+    "missing dependency",
+    "disabled dependency",
+    "dependency pending removal",
+    "active NoMount, clean install",
+    "active Magic Mount, clean install",
+    "active OverlayFS via standard path",
+    "unknown backend ID implementing interface",
+    "disabled active backend cannot use fallback",
+    "removing active backend",
+    "broken active backend",
+    "not a metamodule",
+    "backend without system handler",
+    "numeric metamodule flag",
+    "missing stock launcher",
+    "unknown installed APK",
+    "split installed APK",
+    "unknown Recents APK",
+    "fresh launcher, other packages present",
+    "clean ROM, all four packages absent",
+    "no previous module, other model",
+    "previous module backup, other model"
+  ],
+  "shell_syntax": "5 scripts passed Git Bash",
+  "real_modules_modified": false,
+  "android_execution_tested": false,
+  "installed_or_reboot_tested": false
+}

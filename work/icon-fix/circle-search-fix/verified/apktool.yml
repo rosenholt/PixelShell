@@ -1,0 +1,10 @@
+version: 3.0.3
+apkFileName: PixelLauncher-circle.apk
+sdkInfo:
+  minSdkVersion: 29
+doNotCompress:
+- arsc
+- dex
+- png
+- AndroidManifest.xml
+- assets/fonts/LockScreenWeatherFilledRoundVF.ttf

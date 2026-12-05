@@ -1,0 +1,23 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.pixel.icongallery">
+    <permission android:name="local.pixel.icongallery.APPLY" android:protectionLevel="signature" />
+    <uses-permission android:name="local.pixel.icongallery.APPLY" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <queries>
+        <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent>
+        <package android:name="com.google.android.apps.nexuslauncher"/>
+        <intent><action android:name="org.adw.launcher.THEMES"/></intent>
+        <intent><action android:name="com.novalauncher.THEME"/></intent>
+        <intent><action android:name="com.anddoes.launcher.THEME"/></intent>
+        <intent><action android:name="com.teslacoilsw.launcher.THEME"/></intent>
+    </queries>
+    <application android:label="Pixel Customizer" android:icon="@mipmap/ic_launcher"
+        android:theme="@android:style/Theme.Material.NoActionBar" android:allowBackup="false">
+        <activity android:name="com.android.launcher3.popup.LocalIconGalleryActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <provider android:name="com.android.launcher3.popup.GalleryProvider"
+            android:authorities="local.pixel.icongallery.images" android:exported="false" android:grantUriPermissions="true"/>
+        <provider android:name="com.android.launcher3.popup.WorkspaceProvider"
+            android:authorities="local.pixel.icongallery.desktop" android:exported="false" android:grantUriPermissions="true"/>
+    </application>
+</manifest>
